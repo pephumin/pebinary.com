@@ -70,7 +70,8 @@ And below are the electronic copies of the completed paperwork that we have got 
 
 ---
 
-#### Updated on 2 August 2016 <span class="label blue">updated</span>
+### Updated on 2 August 2016 <span class="label blue">updated</span>
+{: .h4}
 
 Based on the paperwork we have got back from the [Department of Business Development, Ministry of Commerce] {% include 0-base/ext.html %}, it shows that our business registration number is **0-1055-59113-73-4**. And we also expect to get the same number for VAT registration from [The Revenue Department, Ministry of Finance] {% include 0-base/ext.html %}.
 

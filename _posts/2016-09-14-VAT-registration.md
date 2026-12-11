@@ -29,7 +29,8 @@ And staff from [The Revenue Department, Ministry of Finance] {% include 0-base/e
 
 ---
 
-#### Updated on 5 October 2016
+### Updated on 5 October 2016
+{: .h4}
 
 Today, we have received the official document from [The Revenue Department, Ministry of Finance] {% include 0-base/ext.html %} which was sent to us by postal. We are told to put this document on the wall within our office on a spot where it can be easily see and read by anyone who comes and visits our office.
 
@@ -37,7 +38,8 @@ Today, we have received the official document from [The Revenue Department, Mini
 
 ---
 
-#### Updated on 11 October 2016 <span class="label blue">updated</span>
+### Updated on 11 October 2016 <span class="label blue">updated</span>
+{: .h4}
 
 And below are the electronic copies of the completed paperwork that we have got back from the [The Revenue Department, Ministry of Finance] {% include 0-base/ext.html %} regarding to our official `VAT certificate registration`.
 

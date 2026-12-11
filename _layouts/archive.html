@@ -12,7 +12,7 @@ layout: main
     {% else %}
     <div class="col-xs-12 col-sm-12 col-md-9 col-lg-9 blog-content">
     {% endif %}
-      <h4><i class="pe-archive"></i> Archive of Blogs</h4>
+      <h3 class="h4"><i class="pe-archive"></i> Archive of Blogs</h3>
       <p>
       {% if page.type == "category" %}
         Showing the last <span class="orange"><strong>{{ site.jekyll-archives.limit }}</strong></span> blogs in <span class="orange"><strong>{{ page.type }}</strong></span>: <i class="pe-folder-open"></i> {{ page.title }}

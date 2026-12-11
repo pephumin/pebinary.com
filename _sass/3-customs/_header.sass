@@ -1,6 +1,16 @@
 header
   //margin: 10px 0px 0px 0px
 
+  // The header's row has no .container around it, so Bootstrap's -15px row margins pushed it past both edges of
+  // the screen and made every page scroll sideways on a phone. Zero margins keep it centred exactly where it was.
+  > .row
+    margin-left: 0
+    margin-right: 0
+
+  // Bootstrap's fixed 750px container is wider than the padded column on a 768px screen.
+  .container
+    max-width: 100%
+
   .header-1
     font-family: "ubuntu"
     font-size: 0.8rem
@@ -41,13 +51,13 @@ header
 
     .header-1
       padding: 5px 10px
-      font-size: 0.7rem
+      font-size: 0.8rem
 
     .header-2
       padding: 5px 10px
 
       .description
-        font-size: 0.7rem
+        font-size: 0.8rem
 
       .thai-name
         font-size: 0.75rem

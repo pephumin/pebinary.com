@@ -25,7 +25,7 @@ section
   padding: 30px 0
   margin: 0 auto
 
-h1, h2, h3, h4, h5, h6
+h1, h2, h3, h4, h5, h6, .h4
   margin-top: 1.7rem
   margin-bottom: 1.2rem
 
@@ -55,7 +55,7 @@ hr:after
   content: ""
 
 del
-  color: $lightgrey
+  color: $mutedgrey
   text-decoration: line-through
 
 pre
@@ -205,12 +205,13 @@ span.pe-stack.active
   display: inline-block
   padding: 3px 4px
   font-family: "ubuntu"
-  font-size: 65%
+  // At least 12px: 65% made the "required" label 9.1px.
+  font-size: 0.75rem
   font-weight: bold
   text-transform: uppercase
   line-height: 1
   color: $white
-  background-color: $red
+  background-color: $crimson
   vertical-align: text-top
   border-radius: 4px
   box-shadow: inset -2px -2px 0 transparentize($black, 0.5)
@@ -225,12 +226,13 @@ span.pe-stack.active
   background-color: $indigo
 
 .note
-  font-size: 0.7rem
-  color: $red
+  font-size: 0.8rem
+  color: $crimson
 
+// Footnote marks sit on the see-through banner over a photo too, so they take the darker red.
 .footnote,
 .reversefootnote
-  color: $red
+  color: $darkred
 
 .chart
   width: 300px
@@ -255,3 +257,34 @@ i.pe-quote-left, i.pe-quote-right
 
 span.input-group-addon.input-group-addon-top
   vertical-align: top
+
+// The office map (contact and about pages) fills its column up to its old 600px, so it never runs off a phone screen.
+.map-frame
+  width: 100%
+  max-width: 600px
+
+@media (max-width: 767px)
+  .map-frame
+    height: 320px
+
+// Reading width: page intros, the "why" sections and blog excerpts ran 120 to 160 characters a line on desktop.
+// (ch is the width of a "0"; running text fits more letters than that, so 64ch lands under 80 characters.)
+section.container > p,
+.why > p,
+.post-excerpt p,
+.post-content p
+  max-width: 64ch
+
+.intro-text p,
+.carousel-caption > p
+  max-width: 56ch
+  margin-left: auto
+  margin-right: auto
+
+// Avoid a single word alone on the last line of a paragraph.
+p
+  text-wrap: pretty
+
+// Headings wrap into lines of similar length, so no word is left alone on the last line.
+h1, h2, h3, h4
+  text-wrap: balance

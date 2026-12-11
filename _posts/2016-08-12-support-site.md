@@ -52,7 +52,8 @@ And lastly, the ultimate objective is to use both the layout and the typography 
 
 ---
 
-#### Updated on 5 September 2016 <span class="label blue">updated</span>
+### Updated on 5 September 2016 <span class="label blue">updated</span>
+{: .h4}
 
 `Support website` has been also completed after a month of building.
 

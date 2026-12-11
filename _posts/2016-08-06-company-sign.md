@@ -30,7 +30,8 @@ We also have got the suggested dimension for our signage to be 88cm x 22cm. We p
 
 ---
 
-#### Updated on 31 August 2016
+### Updated on 31 August 2016
+{: .h4}
 
 Below is the picture of the finished signage which is ready to be installed in the front of the venue. And the schedule to install this signage has been planned to be on **10 September 2016**.
 
@@ -42,7 +43,8 @@ And yes, overall we can say that we are very happy with the outcome.
 
 ---
 
-#### Updated on 10 September 2016 <span class="label blue">updated</span>
+### Updated on 10 September 2016 <span class="label blue">updated</span>
+{: .h4}
 
 We have finally install the signage up on the wall as shown from the picture below which was taken right after the installation.
 

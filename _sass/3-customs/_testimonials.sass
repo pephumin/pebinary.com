@@ -10,7 +10,8 @@
   border: 2px dotted transparent
 
 .reference-person
-  width: 100%
+  // auto, not 100%: with the 20px margin, 100% made each box 40px wider than its column (off the screen on a phone).
+  width: auto
   border: 1px solid $lightgrey
   border-radius: 10px
   background-color: aliceblue
@@ -33,7 +34,7 @@
 
   .like-note
     font-size: 0.75rem
-    color: $lightgrey
+    color: $mutedgrey
     text-align: right
 
 @media (max-width: 768px)
