@@ -37,10 +37,10 @@
   <meta property="og:site_name" content="{{ site.title }}">
   {% if page.id %}<meta property="og:type" content="article">{% endif %}
   {% if page.id %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
-  <script type="text/javascript" src="{{ "/assets/js/jquery-2.1.4.min.js" | prepend: site.baseurl }}"></script>
-  <script type="text/javascript" src="{{ "/assets/js/bootstrap.js" | prepend: site.baseurl }}"></script>
-  <script type="text/javascript" src="{{ "/assets/js/jquery-ui.min.js" | prepend: site.baseurl }}"></script>
-  <script type="text/javascript" src="{{ "/assets/js/jquery.steps.js" | prepend: site.baseurl }}"></script>
+  <!-- jQuery 3.7.1 and Bootstrap 3.4.1: the old 2.1.4 and 3.3.7 had published cross-site scripting holes. jQuery UI and
+       jQuery Steps are no longer loaded: nothing on the site used them. -->
+  <script type="text/javascript" src="{{ "/assets/js/jquery-3.7.1.min.js" | prepend: site.baseurl }}"></script>
+  <script type="text/javascript" src="{{ "/assets/js/bootstrap-3.4.1.min.js" | prepend: site.baseurl }}"></script>
   <script type="text/javascript" src="{{ "/assets/js/fv/formValidation.min.js" | prepend: site.baseurl }}"></script>
   <script type="text/javascript" src="{{ "/assets/js/fv/bootstrap.min.js" | prepend: site.baseurl }}"></script>
   <script type="application/ld+json">
